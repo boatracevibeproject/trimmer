@@ -12,6 +12,9 @@
 [![keepalive](https://github.com/boatracevibeproject/trimmer/actions/workflows/keepalive.yml/badge.svg)](https://github.com/boatracevibeproject/trimmer/actions/workflows/keepalive.yml)
 [![dependabot-updates](https://github.com/boatracevibeproject/trimmer/actions/workflows/dependabot/dependabot-updates/badge.svg)](https://github.com/boatracevibeproject/trimmer/actions/workflows/dependabot/dependabot-updates)
 
+> [!WARNING]
+> **開発終了（アーカイブ済み）**: BVP の中でこのパッケージを使うものが無くなったため、開発を終了しました。公開済みの版は Packagist から引き続きインストールできますが、今後の変更は行いません。
+
 文字列（およびネストした配列の中の文字列）を再帰的にトリムする、小さなユーティリティクラスです。
 
 ## モチベーション

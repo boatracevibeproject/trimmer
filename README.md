@@ -12,6 +12,9 @@
 [![keepalive](https://github.com/boatracevibeproject/trimmer/actions/workflows/keepalive.yml/badge.svg)](https://github.com/boatracevibeproject/trimmer/actions/workflows/keepalive.yml)
 [![dependabot-updates](https://github.com/boatracevibeproject/trimmer/actions/workflows/dependabot/dependabot-updates/badge.svg)](https://github.com/boatracevibeproject/trimmer/actions/workflows/dependabot/dependabot-updates)
 
+> [!WARNING]
+> **No longer maintained (archived)**: nothing in the BVP organization depends on this package any more. Released versions stay installable from Packagist, but no further changes will be made.
+
 A small utility class that recursively trims whitespace (or custom characters) from strings, including strings nested inside arrays of any depth.
 
 ## Why
